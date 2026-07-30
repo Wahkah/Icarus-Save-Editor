@@ -1,0 +1,27 @@
+name: icarus_save_editor
+description: "A save editor for Icarus — edit gear stats, durability, mods and buffs."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Hashing for the prospect blob container.
+  crypto: ^3.0.0
+  path: ^1.8.0
+  # Locates the user's AppData folder.
+  path_provider: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # Generates game-data lookups from tables extracted out of the game paks.
+  build: ^2.4.0
+  build_runner: ^2.4.0
+
+flutter:
+  uses-material-design: true
